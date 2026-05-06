@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>
+    Africa Inequality Dashboard
+  </title>
+
+  <link
+    rel="stylesheet"
+    href="styles.css"
+  />
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- HEADER -->
+
+    <header>
+
+      <button id="themeToggle">
+        🌙 Dark Mode
+      </button>
+
+      <h1>
+        Economic Inequality in Africa
+      </h1>
+
+      <p>
+        Interactive visualization of Gini coefficient data
+        across selected African countries.
+      </p>
+
+    </header>
+
+    <!-- STATS -->
+
+    <section class="stats-section">
+
+      <div class="stat-card">
+
+        <h3>
+          Highest Inequality
+        </h3>
+
+        <p>
+          South Africa
+        </p>
+
+      </div>
+
+      <div class="stat-card">
+
+        <h3>
+          Latest Gini
+        </h3>
+
+        <p id="averageGini">
+          62.7
+        </p>
+
+      </div>
+
+      <div class="stat-card">
+
+        <h3>
+          Selected Country
+        </h3>
+
+        <p id="selectedCountryCard">
+          South Africa
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- CONTROLS -->
+
+    <section class="controls">
+
+      <label for="countrySelect">
+        Select Country:
+      </label>
+
+      <select id="countrySelect">
+
+        <option value="southAfrica">
+          South Africa
+        </option>
+
+        <option value="kenya">
+          Kenya
+        </option>
+
+        <option value="world">
+          World Average
+        </option>
+
+      </select>
+
+    </section>
+
+    <!-- PROFILE -->
+
+    <section class="profile-section">
+
+      <div class="profile-image-container">
+
+        <img
+          id="countryImage"
+          src=""
+          alt="Country Image"
+        />
+
+      </div>
+
+      <div class="profile-content">
+
+        <h2 id="countryTitle">
+          South Africa
+        </h2>
+
+        <p id="countryDescription">
+          South Africa remains one of the most unequal countries in the world.
+        </p>
+
+        <div class="facts-grid">
+
+          <div class="fact-card">
+
+            <h3>
+              Latest Gini
+            </h3>
+
+            <p id="giniValue">
+              62.7
+            </p>
+
+          </div>
+
+          <div class="fact-card">
+
+            <h3>
+              Population
+            </h3>
+
+            <p id="populationValue">
+              60M
+            </p>
+
+          </div>
+
+          <div class="fact-card">
+
+            <h3>
+              Main Issue
+            </h3>
+
+            <p id="issueValue">
+              Wealth Concentration
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- INSIGHTS -->
+
+    <section class="insights">
+
+      <h2>
+        Key Insights
+      </h2>
+
+      <p id="insightText">
+        South Africa demonstrates one of the highest levels
+        of economic inequality globally.
+      </p>
+
+    </section>
+
+    <!-- LINE CHART -->
+
+    <section class="chart-section">
+
+      <h2>
+        Gini Coefficient Over Time
+      </h2>
+
+      <p class="chart-subtitle">
+        Higher Gini values indicate greater income inequality.
+      </p>
+
+      <canvas id="lineChart"></canvas>
+
+    </section>
+
+    <!-- BAR CHART -->
+
+    <section class="chart-section">
+
+      <h2>
+        Latest Gini Comparison
+      </h2>
+
+      <p class="chart-subtitle">
+        Comparison of latest available inequality indicators.
+      </p>
+
+      <canvas id="barChart"></canvas>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+      <p>
+        Data Sources:
+        World Bank,
+        UNDP,
+        World Inequality Database
+      </p>
+
+    </footer>
+
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
